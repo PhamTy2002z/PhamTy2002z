@@ -217,8 +217,8 @@ class AIPlatformEngineer:
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=PhamTy2002z&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&bg_color=0b0f19&title_color=a78bfa&icon_color=7c3aed" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PhamTy2002z&layout=compact&theme=radical&hide_border=true&langs_count=8&bg_color=0b0f19&title_color=a78bfa" />
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=PhamTy2002z&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&bg_color=0b0f19&title_color=a78bfa&icon_color=7c3aed" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=PhamTy2002z&theme=radical" />
 </p>
 
 <p align="center">
@@ -226,7 +226,7 @@ class AIPlatformEngineer:
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PhamTy2002z&bg_color=0b0f19&color=a78bfa&line=7c3aed&point=ffffff&area=true&hide_border=true" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PhamTy2002z&theme=radical" />
 </p>
 
 ---
